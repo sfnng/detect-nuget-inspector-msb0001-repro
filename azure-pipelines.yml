@@ -50,7 +50,7 @@ steps:
       inputs:
         scanType: 'polaris'
         polarisServerUrl: 'https://poc.polaris.blackduck.com'
-        polarisAccessToken: 'rvb1uibn0h59d9e6tnba154881gop03fidu4n0kn6nl8spfgdhe9rtjebb63p1dhfk89so4u0i2v0'
+        polarisAccessToken: 'rvb1uibn0h59d9e6tnba1548839marpp6fc452tmvqd19sj40mgkdc1a6t3ka56joovo46dokl9te'
         polarisAssessmentTypes: 'SCA'
         polarisTestScaType: 'SCA-PACKAGE'
         polarisApplicationName: 'norm_test'
